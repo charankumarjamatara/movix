@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-manrope);
+  
+  --color-background: #131313;
+  --color-foreground: #e2e2e2;
+  --color-card: #1f1f1f;
+  --color-accent: #e50914;
+  --color-primary: #ffb4aa;
+  --color-muted: #e9bcb6;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
